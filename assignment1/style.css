@@ -1,0 +1,83 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    background-color: #7192dd ;
+    color: #01090f;
+    font-size: large;
+    
+}
+h2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+header{
+    display: flex;
+    background-color: rgb(99, 74, 201);
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 70px;
+}
+
+header nav a {
+    color: black;
+    margin-left: 20px;
+    text-decoration: none;
+} 
+
+a:hover{
+    color: aliceblue;
+    transform: scale(1.5);
+}
+
+.about{
+    font-size: larger;
+    padding: 20px 20px;
+}
+
+table{
+    margin-left: 350px;
+    margin-right: 350px;
+    text-align: center;
+    background-color: cadetblue;
+}
+
+
+section{
+    /* padding-left: 150px;
+    padding-top: 50px; */
+    text-align: center;
+}
+.heading{
+    padding: 50px 60px;
+    background:linear-gradient(to left, #7a709d ,#315397);
+}
+.contact{
+    background-color:rgb(137, 139, 176);
+    color: black;
+}
+ section p a{
+    text-decoration: none;
+    color: rgb(5, 30, 60);
+ }
+
+.projects{
+    background-color: antiquewhite;
+    margin: 20px auto;
+    padding: 20px;
+    width: 200px;
+border-radius: 10px;
+background-color: darkslategray;
+color: antiquewhite;
+box-shadow: 5px 5px 5px 5px #d4cfe4;
+}
+.projectsP{
+display: block;
+}
+
+footer{
+    text-align: center;
+    background-color: rgb(83, 94, 113);
+    padding: 30px 40px;
+}

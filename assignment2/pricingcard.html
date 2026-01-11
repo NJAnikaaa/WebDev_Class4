@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricing Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #c3c3ec;
+      padding: 40px;
+    }
+
+    .card {
+      width: 250px;
+      padding: 20px;
+      border-radius: 10px;
+      background: rgb(65, 144, 165);
+      color: rgb(243, 238, 238);
+      box-shadow: 0 4px 8px rgba(7, 186, 177, 0.2);
+      text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .popular {
+      border: 3px solid #4CAF50;
+      transform: scale(1.05);
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      color: #100707;
+    }
+
+    .card h2 {
+      margin: 10px 0;
+      color: #040f05;
+    }
+
+    .card ul {
+      text-align: left;
+    }
+
+
+    .card button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background: #2196F3;
+      color: white;
+      cursor: pointer;
+    }
+
+    .card button:hover {
+      background: #858458;
+    }
+  </style>
+</head>
+<body>
+  <!-- Basic Plan -->
+  <div class="card">
+    <h3>Basic Plan</h3>
+    <h2>30BDT/month</h2>
+    <ul>
+      <li>Access to basic features</li>
+      <li>Email support</li>
+      <li>Community access</li>
+    </ul>
+    <button>Subscribe</button>
+  </div>
+
+  <!-- Pro Plan Popular -->
+  <div class="card popular">
+    <h3>Pro Plan</h3>
+    <h2>89BDT/month</h2>
+    <ul>
+      <li>Unlimited projects</li>
+      <li>Priority support</li>
+      <li>Free updates</li>
+    </ul>
+    <button>Subscribe</button>
+  </div>
+
+  <!-- Enterprise Plan -->
+  <div class="card">
+    <h3>Enterprise Plan</h3>
+    <h2>99BDT/month</h2>
+    <ul>
+      <li>All Pro features</li>
+      <li>Dedicated account manager</li>
+      <li>Custom solutions</li>
+    </ul>
+    <button>Subscribe</button>
+  </div>
+</body>
+</html>
