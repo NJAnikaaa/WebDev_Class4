@@ -37,10 +37,10 @@ a:hover{
 }
 
 table{
-    margin-left: 350px;
-    margin-right: 350px;
-    text-align: center;
+    margin: auto;
+    border-collapse: collapse;
     background-color: cadetblue;
+    width: 60%;
 }
 
 
